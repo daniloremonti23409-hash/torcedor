@@ -1,0 +1,162 @@
+/* ====== RESET ====== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+   
+  /* ====== BODY ====== */
+  body {
+    background: linear-gradient(135deg, #005c1f, #00a83e);
+    color: #222;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-attachment: fixed;
+  }
+   
+  /* ====== HEADER ====== */
+  header {
+    background-color: #fff;
+    text-align: center;
+    padding: 2rem 1rem;
+    border-bottom: 5px solid #f1c40f; /* amarelo vibrante */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+   
+  header .logo h1 {
+    color: #007f3d; /* verde bandeira */
+    font-size: 2.2rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+   
+  header .logo p {
+    color: #555;
+    font-style: italic;
+    margin-top: 0.5rem;
+    font-size: 1rem;
+  }
+   
+  /* ====== MAIN CONTENT ====== */
+  main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+  }
+   
+  .Container {
+    background-color: #fff;
+    padding: 2rem 3rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+    max-width: 500px;
+    width: 100%;
+    border-top: 5px solid #f1c40f;
+  }
+   
+  /* ====== TÍTULOS ====== */
+  .Container h2 {
+    text-align: center;
+    color: #007f3d;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    border-bottom: 2px solid #f1c40f;
+    display: inline-block;
+    padding-bottom: 0.3rem;
+  }
+   
+  .Container p {
+    text-align: center;
+    color: #444;
+    margin-bottom: 2rem;
+    font-size: 0.95rem;
+  }
+   
+  /* ====== FORM ====== */
+  form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+    color: #222;
+  }
+   
+  form input[type="text"],
+  form input[type="email"],
+  form select {
+    width: 100%;
+    padding: 0.7rem;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    outline: none;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+  }
+   
+  form input[type="text"]:focus,
+  form input[type="email"]:focus,
+  form select:focus {
+    border-color: #00a83e;
+    box-shadow: 0 0 6px rgba(0, 168, 62, 0.3);
+  }
+   
+  form input[type="radio"] {
+    accent-color: #007f3d;
+    margin-right: 0.4rem;
+  }
+   
+  /* ====== SUBMIT BUTTON ====== */
+  form input[type="submit"] {
+    display: block;
+    width: 100%;
+    padding: 0.8rem;
+    background: linear-gradient(90deg, #007f3d, #00a83e);
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    margin-top: 1.5rem;
+    cursor: pointer;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+   
+  form input[type="submit"]:hover {
+    transform: scale(1.03);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  }
+   
+  /* ====== FOOTER ====== */
+  footer {
+    background-color: #007f3d;
+    text-align: center;
+    padding: 1rem;
+    color: white;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    border-top: 4px solid #f1c40f;
+  }
+   
+  footer h3 {
+    font-size: 1rem;
+    color: #f1c40f;
+  }
+   
+  /* ====== RESPONSIVIDADE ====== */
+  @media (max-width: 600px) {
+    .Container {
+      padding: 1.5rem;
+    }
+   
+    header .logo h1 {
+      font-size: 1.8rem;
+    }
+  }
